@@ -1,6 +1,6 @@
 # Privacy Policy — HD+
 
-**Last updated: September 17, 2026**
+**Last updated: December 17, 2026**
 
 HD+ ("the app") is made by Joe Page. This policy covers the Android, iOS, macOS, Windows and Linux
 versions
@@ -55,14 +55,20 @@ pick. That is your hardware and your network — the developer has no access to 
 Location is used for exactly one optional feature: **presence**. A geofence you draw around home
 lets the app tell your hub you've arrived or left, so your own automations can run.
 
-- It is **off until you add a geofence** (More Settings ▸ Presence Tracking), and permission is only
-  requested then.
+- It is **off until you turn it on** (More Settings ▸ Presence Tracking). On Android the app explains
+  what it collects and why, and asks for your agreement, before each system permission prompt.
 - It needs background location on Android and iOS, because the whole point is to notice an arrival
   while the app isn't open. Motion/activity data (driving → stopped) is used on the same feature to
   confirm an arrival that the OS geofence reported unreliably.
-- **Your coordinates are never transmitted.** The only thing sent when a geofence trips is an
+- **Where you are is checked on your device.** When a geofence trips, the only thing sent is an
   arrived/departed command to a presence device on *your* hub — the same command a button press
-  would send. The geofence itself is stored on your device.
+  would send.
+- **The places you add are part of your dashboard config.** They're stored on your device and included
+  in any backup you make, which may be saved to your hub or to a file you pick.
+- **Picking a place on the map loads that area** from OpenStreetMap, or from Google Maps if you added a
+  key. The picker starts at your current location, so that service sees the area you're in.
+- **None of it reaches the developer.** Coordinates are kept out of the log file, and your geofences
+  are removed from support and crash reports.
 - Decline location, or add no geofence, and everything else in the app works normally.
 
 Weather, radar and pollen tiles do **not** use your device's location. They use the place you typed
@@ -135,10 +141,11 @@ Hubitat community, documentation, an app store page — open in your browser and
 This is the one place data reaches the developer, and it is the only one.
 
 **When you send a support report** (About ▸ Support / Feedback), the app uploads the local log
-file so a problem can be reproduced. Hub tokens are obscured before they're sent. 
+file and your dashboard config so a problem can be reproduced. Before they're
+sent, hub tokens are obscured, and your Hub Login Security credentials and geofences are removed.
 The log holds what the app was doing: app version, OS version, device model,
-battery level, memory, CPU count, device and tile names, and local addresses. No location, and no
-video or camera frame.
+battery level, memory, CPU count, device and tile names, and local addresses. Neither holds your
+device's location, or any video or camera frame.
 
 **If the app crashes**, the same upload happens automatically on the next launch, and the app says so
 with a "Reporting crash" message. That is the only upload you don't start yourself.
@@ -154,7 +161,7 @@ the problem. They are deleted automatically after a short period of time
 - No third-party analytics, attribution, or tracking SDK — there is no usage tracking of any kind.
 - No account, sign-in, or email collection. The only login is to your own hub.
 - No selling or sharing of data with anyone, for any purpose.
-- No device location reported to anyone, and no coordinates sent to your hub.
+- No device location sent to the developer, sold, or used for advertising.
 - No photo or video from any camera — yours or the device's — is stored or transmitted, ever.
 
 ---
