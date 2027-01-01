@@ -1,6 +1,6 @@
 # Privacy Policy — HD+
 
-**Last updated: December 17, 2026**
+**Last updated: January 1, 2027**
 
 HD+ ("the app") is made by Joe Page. This policy covers the Android, iOS, macOS, Windows and Linux
 versions
@@ -73,6 +73,19 @@ lets the app tell your hub you've arrived or left, so your own automations can r
 
 Weather, radar and pollen tiles do **not** use your device's location. They use the place you typed
 or searched for when you added the tile.
+
+---
+
+## Phone status
+
+If you turn on **Send Phone Status** in a device's edit menu, the app sends this phone's battery level,
+whether it's charging, the type of charger (Android only) and whether it's on Wi-Fi to that device on
+*your* hub, so your own automations can use them.
+
+- It is **off until you turn it on**, and stops when you turn it off.
+- On Android it keeps working while the app is closed. On iOS it's only sent while the app is running.
+- It doesn't include your location or the name of your Wi-Fi network.
+- **None of it reaches the developer.**
 
 ---
 
@@ -178,6 +191,7 @@ account system and collects no personal information from anyone.
 | To do this | Go here |
 |---|---|
 | Stop using location | More Settings ▸ Presence Tracking — delete your geofences, or revoke location permission in the OS |
+| Stop reporting battery and charging to your hub | Edit the hub device it's sent to ▸ Send Phone Status — turn it off |
 | Stop the app using the front camera | More Settings ▸ Dashboard Mode ▸ Screensaver ▸ Wake On Motion — turn it off, or revoke camera permission in the OS |
 | Keep everything on your LAN | Hub Details ▸ Cloud Mode — set it to Off, and don't add a cloud token |
 | Stop contacting Unsplash | Pick a bundled image, a color or a gradient instead |
